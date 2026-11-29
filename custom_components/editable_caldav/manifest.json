@@ -1,0 +1,13 @@
+{
+  "domain": "editable_caldav",
+  "name": "Editable CalDAV",
+  "codeowners": ["@DeltaEchoFour"],
+  "config_flow": true,
+  "dependencies": ["caldav"],
+  "documentation": "https://github.com/DeltaEchoFour/ha-editable-caldav",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/DeltaEchoFour/ha-editable-caldav/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

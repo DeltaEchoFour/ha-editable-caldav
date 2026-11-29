@@ -1,0 +1,21 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Editable CalDAV",
+        "description": "Pick the CalDAV account to use. Its sign-in stays in the CalDAV integration; this only reads it.",
+        "data": { "source_entry_id": "CalDAV account" }
+      },
+      "reconfigure": {
+        "title": "Editable CalDAV",
+        "description": "Pick the CalDAV account to use.",
+        "data": { "source_entry_id": "CalDAV account" }
+      }
+    },
+    "abort": {
+      "no_caldav": "Set up the CalDAV integration first, then add this.",
+      "already_configured": "That CalDAV account is already added.",
+      "reconfigure_successful": "Updated."
+    }
+  }
+}
